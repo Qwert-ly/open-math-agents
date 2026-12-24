@@ -1,0 +1,1 @@
+{"problem": "baker-matrices-k11", "value": 400, "by": "Qwert-ly", "notes": "400-step strong shift equivalence chain from [[1,12],[11,1]] to [[1,132],[1,1]] (max dimension 6, max entry 131, work 208504), found via custom Rust anchor-bridging and path-compression search."}
